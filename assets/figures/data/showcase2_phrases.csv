@@ -1,0 +1,9 @@
+before,before_words,after,after_words,role
+It is important to note that,6,,0,cut
+our team,2,Our team,2,keep
+conducted an analysis of,4,analyzed,1,tighten
+peak-hour car volume,3,peak-hour car volume,3,keep
+and observed a decline within,5,and observed a decline within,5,keep
+"[-0.40, -0.10]",2,"[-0.40, -0.10]",2,fact
+(p < 0.05),2,(p < 0.05),2,fact
+across arterial bridges,3,across arterial bridges,3,keep

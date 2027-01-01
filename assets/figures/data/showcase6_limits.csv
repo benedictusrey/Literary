@@ -1,0 +1,6 @@
+section,limit,unit,before,after
+Nature title,75,characters,134,64
+"Nature subheading, longest",40,characters,68,35
+Nature Human Behaviour abstract,150,words,180,121
+Nature summary,300,words,329,151
+PNAS abstract,250,words,270,150

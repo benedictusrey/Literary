@@ -1,0 +1,11 @@
+claim: "Nine fewer words, every number kept"
+unit_of_n: "sentence (n = 1 pair)"
+look: "custom (blue cloth, red pencil, gilt)"
+mode: "editorial"
+comparison: "before vs after benchmark fixture"
+uncertainty_metric: "none (exact counts)"
+missingness: "none"
+journal: "neutral"
+width: "double"
+height_mm: 150.0
+data_files: ["data/showcase2_phrases.csv"]

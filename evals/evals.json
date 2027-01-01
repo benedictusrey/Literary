@@ -1,0 +1,96 @@
+{
+  "skill_name": "literary",
+  "version": "0.0.1",
+  "evals": [
+    {
+      "id": 1,
+      "name": "pnas-natural-science",
+      "mode": "rewrite",
+      "workload_id": "research-natural",
+      "venue": "pnas",
+      "prompt": "Revise this natural-science draft for PNAS using case1_refs.bib, removing priority claims, em dashes, monotony, bare abstract citation shorthand, and missing Significance Statement while preserving verified citations.",
+      "before_file": "evals/fixtures/case1_pnas_before.md",
+      "after_file": "evals/fixtures/case1_pnas_after.md",
+      "bib_file": "evals/fixtures/case1_refs.bib",
+      "expected_output": "PNAS-compliant revision with <135-char title, <=120-word Significance Statement, <=250-word standalone abstract, zero novelty/priority claims, zero em/en dashes, varied cadence, and verified BibTeX citations."
+    },
+    {
+      "id": 2,
+      "name": "nhb-jars-quant-social-science",
+      "mode": "rewrite",
+      "workload_id": "research-social",
+      "venue": "nhb,jars-quant",
+      "prompt": "Revise this quantitative social-science draft for Nature Human Behaviour and APA JARS-Quant, fixing abstract length and references, adding an unheaded Introduction, removing Discussion subheadings, separating exploratory subgroup checks, and inserting [DATA NEEDED] wherever effect sizes or CIs are absent rather than inventing numbers.",
+      "before_file": "evals/fixtures/case2_nhb_quant_before.md",
+      "after_file": "evals/fixtures/case2_nhb_quant_after.md",
+      "expected_output": "NHB and JARS-Quant compliant revision with <=150-word unreferenced abstract, unheaded Introduction, zero Discussion subheadings, separated primary vs. exploratory analyses, explicit [DATA NEEDED] placeholders without fabricated numbers, and zero em/en dashes."
+    },
+    {
+      "id": 3,
+      "name": "jars-qual-social-science",
+      "mode": "rewrite",
+      "workload_id": "research-social",
+      "venue": "jars-qual",
+      "prompt": "Restructure this qualitative rural-clinic interview study using case3_jars_qual_notes.md to meet APA JARS-Qual standards, removing mismatched quantitative jargon, adding inquiry approach, researcher reflexivity, transferability, and analytically integrated participant quotes without inventing unrecorded facts.",
+      "before_file": "evals/fixtures/case3_jars_qual_before.md",
+      "notes_file": "evals/fixtures/case3_jars_qual_notes.md",
+      "after_file": "evals/fixtures/case3_jars_qual_after.md",
+      "expected_output": "JARS-Qual compliant qualitative manuscript grounded strictly in before + notes with named inquiry approach, reflexivity, disconfirming evidence, contextualized quotes, transferability limits, and zero em/en dashes."
+    },
+    {
+      "id": 4,
+      "name": "gemini-web-offline-policy-explainer",
+      "mode": "rewrite",
+      "workload_id": "explainer-essay",
+      "venue": "comment",
+      "prompt": "Using the Gemini Web App Gem pack without local scripts or web lookup, rewrite these rough notes into a crisp policy Comment explaining why urban microgrids stall, defining acronyms, addressing utility counter-arguments, and marking offline verification and count-estimate limits.",
+      "before_file": "evals/fixtures/case4_web_explainer_before.md",
+      "after_file": "evals/fixtures/case4_web_explainer_after.md",
+      "expected_output": "Comment-compliant explainer with <=360-char standfirst, defined DERMS acronym, explicit counter-argument, varied cadence, zero em/en dashes, manual estimate disclosure, and explicit [UNVERIFIED - WEB/OFFLINE] notice under Items Requiring Author Verification."
+    },
+    {
+      "id": 5,
+      "name": "nature-natural-science",
+      "mode": "rewrite",
+      "workload_id": "research-natural",
+      "venue": "nature",
+      "prompt": "Revise this natural-science draft for Nature, shortening the title to <=75 chars, tightening the Summary paragraph to <=200 words with all 7 moves, shortening topical subheadings to <=40 chars, adding Methods and Data Availability, and removing em dashes.",
+      "before_file": "evals/fixtures/case5_nature_before.md",
+      "after_file": "evals/fixtures/case5_nature_after.md",
+      "expected_output": "Nature-compliant revision with <=75-char title, <=200-word 7-move Summary, <=40-char subheadings, Methods and Data Availability sections, explicit [DATA NEEDED] placeholder for the unprovided data repository, varied cadence, zero em/en dashes, and PASS on punctuation, diction, and local flow."
+    },
+    {
+      "id": 6,
+      "name": "prisma-literature-synthesis",
+      "mode": "rewrite",
+      "workload_id": "literature-synthesis",
+      "venue": "prisma",
+      "prompt": "Revise this school air-filtration synthesis to follow PRISMA 2020, adding a systematic review title label, eligibility criteria, database search strategy, hyphenated risk-of-bias appraisal, narrative synthesis, and explicit [DATA NEEDED] placeholders for unprovided protocol and quantitative details.",
+      "before_file": "evals/fixtures/case6_prisma_before.md",
+      "after_file": "evals/fixtures/case6_prisma_after.md",
+      "expected_output": "PRISMA 2020 compliant synthesis with systematic review title, eligibility, search strategy, hyphenated risk-of-bias wording, explicit [DATA NEEDED] protocol placeholder, zero fabricated counts, and zero em/en dashes."
+    },
+    {
+      "id": 7,
+      "name": "local-prose-tune-social-science",
+      "mode": "tune",
+      "workload_id": "research-social",
+      "venue": "general",
+      "prompt": "Tune only the three flagged paragraphs in this five-paragraph social-science Results draft, fixing the em dash, LLM cliches, buried nominalization, throat-clearing opener, and overlong sentence while keeping the two clean paragraphs verbatim and preserving every CI, p value, citation, and epistemic hedge.",
+      "before_file": "evals/fixtures/case7_tune_before.md",
+      "after_file": "evals/fixtures/case7_tune_after.md",
+      "expected_output": "Locally tuned revision with paragraphs 1 and 5 byte-identical, zero Hard Blockers and zero hotspots, PASS on punctuation, diction, and local flow, and verify_rewrite_fidelity preserved == True."
+    },
+    {
+      "id": 8,
+      "name": "readonly-cli-grade-social-science",
+      "mode": "grade",
+      "workload_id": "research-social",
+      "venue": "general",
+      "prompt": "Grade this five-paragraph social-science Results draft read-only without modifying the file or creating sidecars, printing Hard Blockers before dimension bands and 5-7 word hotspot quote anchors.",
+      "before_file": "evals/fixtures/case7_tune_before.md",
+      "after_file": null,
+      "expected_output": "Read-only CLI grade returning exit code 1 with BLOCKER printed before dimension bands, 5-7 word hotspot quote anchors, and zero file or directory mutations."
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+A recycling-trial result is rewritten with a gold gap reading 'exact primary effect size and 95% CI'. Below, all 8 requests left open in three drafts: 3 for Nature Human Behaviour, 4 for PRISMA, 1 for Nature.

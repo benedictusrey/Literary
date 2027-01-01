@@ -1,0 +1,11 @@
+claim: "Five sections too long, all cut to fit"
+unit_of_n: "over-length section (n = 5)"
+look: "custom (blue cloth, red pencil, gilt)"
+mode: "editorial"
+comparison: "before vs after benchmark fixture"
+uncertainty_metric: "none (exact counts)"
+missingness: "none"
+journal: "neutral"
+width: "double"
+height_mm: 150.0
+data_files: ["data/showcase6_limits.csv"]

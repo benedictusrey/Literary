@@ -1,0 +1,11 @@
+.superpowers/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.folio-[0-9][0-9]*.*
+.DS_Store
+Thumbs.db
+
+# Full-paper benchmark: the source article is CC BY-NC-ND, so its PDF and the revised text stay local
+benchmarks/*.pdf
+benchmarks/wood-imaging/local/

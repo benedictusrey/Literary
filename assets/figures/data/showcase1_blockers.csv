@@ -1,0 +1,38 @@
+case_id,side,code,message
+1,before,EM_DASH,"Line 9: em dash found; replace with comma, colon, semicolon, or parentheses."
+1,before,PNAS_ABSTRACT_TOO_LONG,PNAS abstract is 270 words (limit: 250).
+1,before,PNAS_SIGNIFICANCE_MISSING,PNAS submission is missing a Significance Statement (<=120 words).
+1,before,PNAS_NOVELTY_CLAIM,"PNAS prohibits novelty or priority claims (found: first-ever, novel, unprecedented)."
+1,before,CITATION_FLAGGED_MISSING,Unresolved citation or verification placeholder requires author input: unverified_ghost2026
+2,before,EM_DASH,"Line 10: em dash found; replace with comma, colon, semicolon, or parentheses."
+2,before,NHB_ABSTRACT_TOO_LONG,Nature Human Behaviour abstract is 180 words (limit: 150).
+2,before,NHB_ABSTRACT_REFERENCED,Nature Human Behaviour abstracts must be unreferenced.
+2,before,NHB_DISCUSSION_SUBHEADING,Nature Human Behaviour Discussion must not contain subheadings (found 'Theoretical mechanisms').
+2,before,NHB_DISCUSSION_SUBHEADING,Nature Human Behaviour Discussion must not contain subheadings (found 'Policy limits').
+2,before,JARS_QUANT_MISSING_EFFECT_SIZE,Statistical significance reported without effect sizes or confidence intervals (add values or [DATA NEEDED]).
+2,after,CITATION_FLAGGED_MISSING,Unresolved citation or verification placeholder requires author input: DATA NEEDED: exact primary effect size and 95% CI
+2,after,CITATION_FLAGGED_MISSING,"Unresolved citation or verification placeholder requires author input: DATA NEEDED: six-month follow-up effect size, 95% CI, and exact p value"
+2,after,CITATION_FLAGGED_MISSING,"Unresolved citation or verification placeholder requires author input: DATA NEEDED: subgroup effect sizes, 95% CIs, and interaction test"
+3,before,EM_DASH,"Line 17: em dash found; replace with comma, colon, semicolon, or parentheses."
+3,before,JARS_QUAL_QUANT_JARGON,"Qualitative draft uses mismatched quantitative phrasing: proved our hypothesis, statistically generalizable."
+3,before,JARS_QUAL_MISSING_REFLEXIVITY,Qualitative manuscript is missing researcher reflexivity or background description.
+3,before,JARS_QUAL_MISSING_TRANSFERABILITY,Qualitative manuscript is missing limits of transferability.
+4,before,EM_DASH,"Line 5: em dash found; replace with comma, colon, semicolon, or parentheses."
+4,before,EN_DASH,Line 5: en dash found; replace with standard hyphen '-' for ranges or punctuation.
+4,before,EM_DASH,"Line 11: em dash found; replace with comma, colon, semicolon, or parentheses."
+5,before,EM_DASH,"Line 5: em dash found; replace with comma, colon, semicolon, or parentheses."
+5,before,NATURE_TITLE_TOO_LONG,Nature title is 134 characters (limit: 75 including spaces).
+5,before,NATURE_SUMMARY_TOO_LONG,Nature summary paragraph is 329 words (hard max: 300; ideal: <=200).
+5,before,NATURE_SUBHEADING_TOO_LONG,Nature subheading 'Interfacial phosphonate binding dynamics under accelerated damp heat' is 68 characters (limit: 40 including spaces).
+5,after,CITATION_FLAGGED_MISSING,"Unresolved citation or verification placeholder requires author input: DATA NEEDED: data repository, accession link, and code availability"
+6,before,EM_DASH,"Line 5: em dash found; replace with comma, colon, semicolon, or parentheses."
+6,before,PRISMA_TITLE_MISSING_LABEL,"PRISMA 2020 requires identifying the report as a systematic review, scoping review, or meta-analysis in the title."
+6,before,PRISMA_MISSING_CORE_ELEMENT,PRISMA 2020 element missing: eligibility criteria.
+6,before,PRISMA_MISSING_CORE_ELEMENT,PRISMA 2020 element missing: information sources or search strategy.
+6,before,PRISMA_MISSING_CORE_ELEMENT,PRISMA 2020 element missing: risk of bias assessment.
+6,before,PRISMA_MISSING_CORE_ELEMENT,PRISMA 2020 element missing: protocol registration or data availability.
+6,after,CITATION_FLAGGED_MISSING,"Unresolved citation or verification placeholder requires author input: DATA NEEDED: databases searched, final search date, and protocol registration number"
+6,after,CITATION_FLAGGED_MISSING,Unresolved citation or verification placeholder requires author input: DATA NEEDED: risk-of-bias tool and domain ratings
+6,after,CITATION_FLAGGED_MISSING,Unresolved citation or verification placeholder requires author input: DATA NEEDED: screening procedure and record counts for PRISMA flow diagram
+6,after,CITATION_FLAGGED_MISSING,Unresolved citation or verification placeholder requires author input: DATA NEEDED: study-level effect estimates and sample sizes
+7,before,EM_DASH,"Line 7: em dash found; replace with comma, colon, semicolon, or parentheses."

@@ -1,0 +1,11 @@
+claim: "29 blockers in, 8 questions out"
+unit_of_n: "benchmark draft (n = 7 pairs)"
+look: "custom (blue cloth, red pencil, gilt)"
+mode: "editorial"
+comparison: "before vs after benchmark fixture"
+uncertainty_metric: "none (exact counts)"
+missingness: "none"
+journal: "neutral"
+width: "double"
+height_mm: 150.0
+data_files: ["data/showcase1_blockers.csv"]

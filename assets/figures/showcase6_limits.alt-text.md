@@ -1,0 +1,1 @@
+Five pairs of strips against a shared limit line. Nature title 134 to 64 (limit 75 characters); Nature subheading, longest 68 to 35 (limit 40 characters); Nature Human Behaviour abstract 180 to 121 (limit 150 words); Nature summary 329 to 151 (limit 300 words); PNAS abstract 270 to 150 (limit 250 words).

@@ -1,0 +1,1 @@
+Two rows of typeset manuscript pages. The before row carries 29 submission blockers marked in red; the after row carries 8, all gold [DATA NEEDED] flags in the Nature, Nature Human Behaviour and PRISMA drafts.

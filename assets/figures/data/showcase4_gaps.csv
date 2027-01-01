@@ -1,0 +1,9 @@
+case_id,request
+2,exact primary effect size and 95% CI
+2,"six-month follow-up effect size, 95% CI, and exact p value"
+2,"subgroup effect sizes, 95% CIs, and interaction test"
+5,"data repository, accession link, and code availability"
+6,"databases searched, final search date, and protocol registration number"
+6,screening procedure and record counts for PRISMA flow diagram
+6,risk-of-bias tool and domain ratings
+6,study-level effect estimates and sample sizes
