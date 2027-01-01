@@ -193,4 +193,4 @@ Redrawing the README images needs Matplotlib, SciPy, Pillow, and the Figurista p
 
 ## License
 
-Literary is released under the Apache License 2.0. See `LICENSE` for the full terms and for the notice covering third-party papers.
+Literary is released under the Apache License 2.0. See `LICENSE` for the full terms and `NOTICE` for the third-party papers.

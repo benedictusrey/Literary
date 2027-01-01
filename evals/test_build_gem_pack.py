@@ -164,8 +164,11 @@ class TestGeminiCompilerAndManifests(unittest.TestCase):
         self.assertIn("Apache License", license_text)
         self.assertIn("TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION", license_text)
         self.assertIn("Grant of Copyright License", license_text)
-        self.assertIn("research/sources/", license_text)
         self.assertEqual(lc.check_punctuation(license_text), [])
+
+        notice_text = (ROOT / "NOTICE").read_text(encoding="utf-8")
+        self.assertIn("research/sources/", notice_text)
+        self.assertEqual(lc.check_punctuation(notice_text), [])
 
         changelog = ROOT / "CHANGELOG.md"
         self.assertTrue(changelog.is_file(), "CHANGELOG.md missing")

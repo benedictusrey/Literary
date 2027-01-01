@@ -1,0 +1,17 @@
+Literary
+Copyright 2027 benedictusrey
+
+Third-Party Reference Notice
+
+Original skill instructions (`SKILL.md`, `references/`), scripts (`scripts/`),
+generated Gemini Web App exports (`dist/gemini-web/`), tests (`evals/`), and
+documentation in this repository are licensed under
+the Apache License 2.0. See LICENSE.
+
+The article measured in `benchmarks/wood-imaging/` (doi:10.1016/j.inpa.2025.11.008)
+is licensed under CC BY-NC-ND 4.0. Neither its text nor any adapted version is
+distributed with this repository.
+
+The source papers and author guides listed in `research/sources/SOURCES.md` are
+not included in this repository. Each remains under its publisher's license and
+can be read at the address given in that list.
