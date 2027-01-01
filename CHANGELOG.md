@@ -25,6 +25,7 @@ All notable changes to `literary` are documented in this file.
 ### Fixed
 - **Source fidelity in the golden rewrites (`evals/fixtures/`):** Removed details that the "after" drafts had added without a source, including invented review-time figures, search and screening procedures, and a data archive. Missing details now appear as `[DATA NEEDED]` requests, and the *Nature* case expects one.
 - **Published figure records:** Removed local folder paths.
+- **License files:** `LICENSE` now holds the official Apache License 2.0 text, and the third-party notices moved to `NOTICE`.
 
 ### Known limits
 - `diff-check` compares numbers, quotes, citations, and hedges. It does not detect a change of meaning in reworded prose.
